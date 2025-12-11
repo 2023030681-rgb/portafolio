@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Alejandro Gonzalez</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- SELECTOR DE IDIOMA -->
+    <div class="idiomas">
+        <button onclick="cambiarIdioma('es')">ES</button>
+        <button onclick="cambiarIdioma('en')">EN</button>
+        <button onclick="cambiarIdioma('fr')">FR</button>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container header-container">
+            <img src="imagenes/yo.jpeg" alt="Foto de Alejandro Gonzalez" class="perfil">
+            <div class="header-texto">
+                <h1 data-lang="nombre">Alejandro Gonzalez</h1>
+                <p data-lang="perfil">Desarrollador Web Front-End</p>
+                <p data-lang="correo">Correo: 2023030681@upsin.edu.mx</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi">
+        <div class="container">
+            <h2 data-lang="sobre-mi-titulo">Sobre mí</h2>
+            <p data-lang="sobre-mi-texto">
+                Soy estudiante de Ingeniería en Tecnología de la Información, con interés en desarrollo web, diseño de interfaces y aplicaciones interactivas. Me apasiona aprender nuevas tecnologías y crear proyectos funcionales y estéticos.
+            </p>
+        </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades">
+        <div class="container">
+            <h2 data-lang="habilidades-titulo">Habilidades Técnicas</h2>
+            <div class="habilidades-grid">
+                <div class="habilidad">
+                    <h3 data-lang="lenguajes">Lenguajes</h3>
+                    <p>HTML, CSS, JavaScript, Java</p>
+                </div>
+                <div class="habilidad">
+                    <h3 data-lang="frameworks">Frameworks / Librerías</h3>
+                    <p>React, Bootstrap, Tailwind</p>
+                </div>
+                <div class="habilidad">
+                    <h3 data-lang="herramientas">Herramientas</h3>
+                    <p>VS Code, Git, GitHub, Packet Tracer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos">
+        <div class="container">
+            <h2 data-lang="proyectos-titulo">Proyectos</h2>
+            <div class="proyectos-grid">
+                
+                <div class="proyecto">
+                    <h3 data-lang="proyecto1-titulo">Proyecto Universidad</h3>
+                    <p data-lang="proyecto1-desc">Topología completa de la universidad en Cisco Packet Tracer</p>
+                    <p data-lang="proyecto1-tec">Tecnologías: Cisco Packet Tracer, diseño de planos</p>
+                    <button onclick="abrirModal('proyectos/proyecto_escalamiento_de_redes.pdf')" data-lang="ver-proyecto">Ver proyecto</button>
+                </div>
+
+                <div class="proyecto">
+                    <h3 data-lang="proyecto2-titulo">Restaurante Teresita</h3>
+                    <p data-lang="proyecto2-desc">Sistema de comandas digitales</p>
+                    <p data-lang="proyecto2-tec">Tecnologías: JavaScript, MySQL</p>
+                    <button onclick="abrirModal('proyectos/manual tecnico.pdf')" data-lang="ver-proyecto">Ver proyecto</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CV -->
+    <section id="cv">
+        <div class="container">
+            <h2 data-lang="cv-titulo">Currículum Vitae</h2>
+            <a href="documentos/CV de Alejandro Gonzalez.pdf" download data-lang="descargar-cv">Descargar CV (PDF)</a>
+        </div>
+    </section>
+
+    <!-- CERTIFICACIONES -->
+    <section id="certificaciones">
+        <div class="container">
+            <h2 data-lang="certificaciones-titulo">Certificaciones</h2>
+            <div class="proyectos-grid"> <!-- MISMA CLASE QUE PROYECTOS -->
+                
+                <div class="proyecto">
+                    <h3>Certificación Cisco CCNA</h3>
+                    <button onclick="abrirModal('certificaciones/CCNA.pdf')">Ver certificación</button>
+                </div>
+
+                <div class="proyecto">
+                    <h3>Certificación CSS </h3>
+                    <button onclick="abrirModal('certificaciones/CSS.pdf')">Ver certificación</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- IDIOMAS -->
+    <section id="idiomas-seccion">
+        <div class="container">
+            <h2 data-lang="idiomas-titulo">Idiomas</h2>
+            <ul>
+                <li>Español — Nativo</li>
+                <li>Inglés — Intermedio/Avanzado</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2025 Alejandro Gonzalez. Todos los derechos reservados.</p>
+            <div class="redes">
+                <a href="https://github.com/usuario" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL -->
+    <div id="modal" class="modal">
+        <span class="cerrar" onclick="cerrarModal()">&times;</span>
+        <div id="modal-content-container"></div>
+    </div>
+
+    <script src="idiomas.js"></script>
+    <script src="modal.js"></script>
+</body>
+</html>
